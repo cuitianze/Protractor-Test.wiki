@@ -2,12 +2,12 @@
 
 它本身是一个npm模块，内部构建在WebDriverJS之上，使用Jasmine测试框架来定义测试。
 
-Protractor能够真正让你的测试用例运行在浏览器上,完全模拟用户的真实行为.
+Protractor能够真正让你的测试用例运行在浏览器上，完全模拟用户的真实行为。
 
 Protractor运行e2e测试所依赖的主要有以下几个东西:
-* WebDriver APIs,就是上面提到的WebDriverJs,是由Selenium提供给前端测试用的相关js api
-* Selenium Server,一个后端jar包,用来负责跟浏览器驱动进行通讯用的
-* WebDriver browser drivers,用来显示真实网站内容并与Selenium Server通讯用,这里才是传递真实浏览器操作的地方
+* WebDriver APIs，就是上面提到的WebDriverJs，是由Selenium提供给前端测试用的相关js api
+* Selenium Server，一个后端jar包，用来负责跟浏览器驱动进行通讯用的
+* WebDriver browser drivers，用来显示真实网站内容并与Selenium Server通讯用，这里才是传递真实浏览器操作的地方
 
 整个运行过程如下图:
 
