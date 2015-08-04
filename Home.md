@@ -10,3 +10,5 @@ Protractor运行e2e测试所依赖的主要有以下几个东西:
 * WebDriver browser drivers,用来显示真实网站内容并与Selenium Server通讯用,这里才是传递真实浏览器操作的地方
 
 整个运行过程如下图:
+
+![](http://7mnova.com1.z0.glb.clouddn.com/protractor.png)
