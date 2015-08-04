@@ -26,6 +26,7 @@ webdriver-manager update
 但是在天朝，此法行不通，就算翻墙也不行。最简单的办法是手动翻墙下载好后拷贝到安装目录protractor包里的selenium文件夹。
 ***
 下载地址如下：
+
 Chrome Driver    [http://chromedriver.storage.googleapis.com/index.html](http://chromedriver.storage.googleapis.com/index.html)
 selenium-server  [http://selenium-release.storage.googleapis.com/index.html](http://selenium-release.storage.googleapis.com/index.html)
 ***
