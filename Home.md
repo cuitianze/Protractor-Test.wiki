@@ -18,6 +18,13 @@ Protractor运行e2e测试所依赖的主要有以下几个东西:
 npm install -g protractor
 ```
 这会安装两个命令行工具：protractor和webdriver-manager。命令行输入`protractor --version`来确保安装成功。
+
+安装Selenium Server和webdriver
 ```
 webdriver-manager update
 ```
+但是在天朝，此法行不通，就算翻墙也不行。最简单的办法是手动翻墙下载好后拷贝到安装目录protractor包里的selenium文件夹。
+***
+下载地址如下：
+
+***
