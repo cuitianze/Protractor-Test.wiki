@@ -41,9 +41,7 @@ webdriver-manager start
 
 服务器状态信息可以访问http://localhost:4444/wd/hub。
 
-新建一个配置文件conf.js
-
-运行测试：
+git clone 下测试代码，运行测试：
 ```
 protractor conf.js
 ```
