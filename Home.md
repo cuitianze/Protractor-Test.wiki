@@ -33,3 +33,7 @@ webdriver-manager update
 - selenium-server  [http://selenium-release.storage.googleapis.com/index.html](http://selenium-release.storage.googleapis.com/index.html)
 
 ***
+启动一个服务器：
+```
+webdriver-manager start
+```
