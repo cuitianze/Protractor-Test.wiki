@@ -37,3 +37,5 @@ webdriver-manager update
 ```
 webdriver-manager start
 ```
+就让他在后台运行着吧，默认端口是4444。服务器状态信息可以访问http://localhost:4444/wd/hub。
+
