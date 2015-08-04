@@ -12,3 +12,8 @@ Protractor运行e2e测试所依赖的主要有以下几个东西:
 整个运行过程如下图:
 
 ![](http://7mnova.com1.z0.glb.clouddn.com/protractor.png)
+
+全局安装Protractor：
+```
+npm install -g protractor
+```
