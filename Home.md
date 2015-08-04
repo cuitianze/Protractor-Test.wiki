@@ -17,3 +17,7 @@ Protractor运行e2e测试所依赖的主要有以下几个东西:
 ```
 npm install -g protractor
 ```
+这会安装两个命令行工具：protractor和webdriver-manager。命令行输入`protractor --version`来确保安装成功。
+```
+webdriver-manager update
+```
